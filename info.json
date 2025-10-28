@@ -1,0 +1,12 @@
+{
+  "name": "lrm-fast-mining",
+  "version": "0.1.0",
+  "title": "LRM Fast Mining",
+  "author": "iOFFLINE",
+  "factorio_version": "2.0",
+  "dependencies": ["base >= 2.0"],
+  "description": "Reduces mining interval to 50ms, configurable down to 1ms. Increases player mining speed dynamically.",
+  "homepage": "https://mods.factorio.com/user/iOFFLINE",
+  "license": "MIT",
+  "thumbnail": "thumbnail.png"
+}
